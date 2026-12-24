@@ -35,10 +35,30 @@ Online chess is quick and always has an opponent, but you play it on a screen. A
 | Software | written, passes its tests on a computer |
 | First real board | **not built yet** |
 
-Results so far come from simulation:
-- 7,194 random chess moves recognised from the board position, none wrong
-- 372 of 372 promotions by the machine completed
-- a one-square move takes about 0.2 s, plus the time to pick up the piece
+## What we have achieved so far
+These results come from simulation and computer tests, not from a real board yet.
+
+**Speed: the newest step**
+
+| Average time to move the pieces | Before | Now |
+|---|---|---|
+| Normal move | 1.16 s | **0.83 s** (29 % faster) |
+| Capture, two pieces to move | 2.47 s | **1.87 s** (24 % faster) |
+
+Measured over 9,344 moves of simulated games. Reading the board and thinking time come on top.
+
+**Reliability**
+- 882 simulated slides with all six piece types: no piece lost, none tipped over.
+- 8,807 planned slides: none touches another piece.
+- 7,194 random chess moves worked out from the board position: none wrong.
+- 60 complete board readings simulated: 59 fully right, one square wrong in the other.
+- 372 of 372 promotions by the machine completed.
+- 300 random starting mixes: all sorted into the starting position, in under a minute each.
+- 35,853 written test phrases for spoken moves: none understood wrongly, about 1 in 90 needs a choice between two moves.
+
+**Built to correct itself**
+- The software is written to measure the fastest safe speed of each board.
+- If a piece does not arrive, it finds the piece and brings it again, more gently.
 
 Size: 525 x 534 mm open, 45 mm squares.
 
