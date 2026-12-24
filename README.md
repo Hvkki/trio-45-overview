@@ -42,8 +42,8 @@ These results come from simulation and computer tests, not from a real board yet
 
 | Average time to move the pieces | Before | Now |
 |---|---|---|
-| Normal move | 1.16 s | **0.83 s** (29 % faster) |
-| Capture, two pieces to move | 2.47 s | **1.87 s** (24 % faster) |
+| Normal move | 1.16 s | **0.83 s** (29 % less time) |
+| Capture, two pieces to move | 2.47 s | **1.87 s** (24 % less time) |
 
 Measured over 9,344 moves of simulated games. Reading the board and thinking time come on top.
 
